@@ -1,0 +1,66 @@
+html {
+	background-color: #0d3849;
+}
+
+body {
+	font-family: "Poppins", sans-serif;
+	color:  #0d3849;
+}
+
+.header{
+	-webkit-border-radius: 10px 10px 10px 10px;
+	border-radius: 10px 10px 10px 10px;
+	background: #fff;
+	width: 100%;
+	height: 60px;
+	position: relative;
+	-webkit-box-shadow: 0 30px 60px 0 rgba(0,0,0,0.2);
+	box-shadow: 0 30px 60px 0 rgba(0,0,0,0.2);
+
+}
+
+.Logout{
+	text-decoration: none;
+}
+
+.CompanyName{
+	text-decoration: none;
+	margin-left: 45%;
+	margin-top: -50px ;
+	font-family: "NRT";
+	font-size: 23px;
+	color: #0d3849;
+	font-weight: bold;
+}
+.UserName{
+	text-decoration: none;
+	margin-left: 85%;
+	margin-top: -50px ;
+	font-family: "NRT";
+	font-size: 20px;
+	color: #0d3849;
+	font-weight: bold;
+}
+
+
+.InfoTable th{
+	border: solid #fff;
+	background-color: #F58D00 ;
+	text-align: center;
+	font-family: "NRT";
+	font-size: 13pt;
+	
+}
+.InfoTable td{
+	background-color: #bebcbd;
+	text-align: center;
+	color: #494949;
+	font-family: "NRT";
+	font-size: 13pt;
+
+
+
+
+
+
+}

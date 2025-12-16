@@ -1,0 +1,85 @@
+body{
+    color: #FFF;
+    background-color: #07354c;
+
+}
+
+
+
+/* End paunlic css  */
+
+.button{
+
+    background-color: #3B5998 ;
+    width: 300px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-family: Calibri;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 200px;
+}
+
+.button:hover {
+    background-color: #5b80a4;
+    color: white;
+}
+.StageTitle{
+
+    text-align: center;
+    font-family: Calibri;
+    font-weight: bold;
+    font-size: 26px;
+}
+
+
+.Profiletable{
+
+    -webkit-border-radius: 10px 10px 10px 10px;
+    border-radius: 10px 10px 10px 10px;
+    background: #fff;
+    width: 80%;
+    margin-top: 5%;
+    margin-left: 10%;
+    height: 85%;
+    position: relative;
+    overflow-y: auto;
+    -webkit-box-shadow: 0 30px 60px 0 rgba(0,0,0,0.3);
+    box-shadow: 0 30px 60px 0 rgba(0,0,0,0.3)
+
+}
+
+.InfoTable th{
+    border: solid #fff;
+    background-color: #F58D00 ;
+    text-align: center;
+    width: 157px;
+    height: 30px;
+    font-family: 'NRT' ;
+    padding-top: 0.3%!important;
+    padding-bottom: 0.3%!important;
+
+}
+.InfoTable td{
+    background-color: #bebcbd;
+    text-align: center;
+    color: #494949;
+    font-family: 'NRT' ;
+    padding-top: 1%!important;
+    padding-bottom: 1%!important;
+
+
+
+
+
+}
+.titleform {
+    font-family: 'NRT';
+    font-size: 20px;
+    color: #002f4f;
+    font-weight: bold;
+    text-align: center;
+
+}
